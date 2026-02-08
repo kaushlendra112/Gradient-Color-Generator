@@ -16,6 +16,11 @@ It allows users to generate beautiful CSS gradients, preview them instantly, and
 - JavaScript
 - JavaScript DOM
 
+## 🌐 Live Link 
+```
+https://gradient-color-generater.netlify.app/
+```
+
 ## 📂 Project Setup
 1. Clone the repository
    ```bash
